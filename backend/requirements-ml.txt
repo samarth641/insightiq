@@ -1,0 +1,8 @@
+# Optional ML stack for extending the scoring engine with trained models
+# (XGBoost / LightGBM / Isolation Forest). The core platform runs without these;
+# the built-in engine is a deterministic, explainable weighted model.
+pandas==2.2.3
+numpy==2.1.3
+scikit-learn==1.5.2
+xgboost==2.1.3
+lightgbm==4.5.0
